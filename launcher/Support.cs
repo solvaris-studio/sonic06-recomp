@@ -14,9 +14,9 @@ namespace Sonic06Launcher
     static class Support
     {
         // Opened after a bug report is saved: a new issue, with the bug template.
-        public const string IssuesUrl = "https://github.com/DrummingBird1/sonic06-recomp/issues/new?template=bug.md";
+        public const string IssuesUrl = "https://github.com/solvaris-studio/sonic06-recomp/issues/new?template=bug.md";
         // An install from the release exe updates from the next release exe (Installer.cs).
-        public const string ReleasesUrl = "https://github.com/DrummingBird1/sonic06-recomp/releases/latest";
+        public const string ReleasesUrl = "https://github.com/solvaris-studio/sonic06-recomp/releases/latest";
 
         /// <summary>
         /// A checkout: git pull, and when anything came in, the toolkit, the lift and the build again.

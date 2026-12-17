@@ -2,8 +2,8 @@
 
 Thanks for looking. Soleanna (the repository is `sonic06-recomp`) is a static recompilation of the PS3 version of Sonic the Hedgehog (2006). Help is welcome in four ways, and you don't need to write code for the first two.
 
-1. **Try it on your PC** and fill in a [hardware report](https://github.com/DrummingBird1/sonic06-recomp/issues/new?template=hardware.md). It has been tested on one PC so far, so every report from other hardware counts.
-2. **Play a stage to the end**, or as far as you can, and [report](https://github.com/DrummingBird1/sonic06-recomp/issues/new?template=bug.md) what breaks. Attach the zip from the launcher's **Support → Create a bug report**.
+1. **Try it on your PC** and fill in a [hardware report](https://github.com/solvaris-studio/sonic06-recomp/issues/new?template=hardware.md). It has been tested on one PC so far, so every report from other hardware counts.
+2. **Play a stage to the end**, or as far as you can, and [report](https://github.com/solvaris-studio/sonic06-recomp/issues/new?template=bug.md) what breaks. Attach the zip from the launcher's **Support → Create a bug report**.
 3. **Fix or improve a translation** in `launcher/Strings/<code>.json`. English (`en.json`) is the reference; nobody has reviewed the other nine yet.
 4. **Change the code**: the launcher, the port's own code, or the toolkit patches.
 
@@ -80,7 +80,7 @@ What an agent has to know besides the rule above:
 - **The toolkit changes only through `work/ps3recomp` and `-Export`**, never in the ps3recomp clone it was copied from.
 - **Timing comparisons:** alternate A and B with the same exe, with nothing else loading the PC.
 - **Two traps.** A save in `gamedata/` sends EPISODE SELECT straight to the town, so move it aside when you measure the story. In Git Bash, an argument that starts with `/`, like a `sweep.py` pattern, turns into a Windows path: run it with `MSYS_NO_PATHCONV=1`.
-- **Where the state is:** the Status table in the README, [CHANGELOG.md](CHANGELOG.md), and the open [issues](https://github.com/DrummingBird1/sonic06-recomp/issues). The issues are the to-do list.
+- **Where the state is:** the Status table in the README, [CHANGELOG.md](CHANGELOG.md), and the open [issues](https://github.com/solvaris-studio/sonic06-recomp/issues). The issues are the to-do list.
 
 ## Pull requests
 
