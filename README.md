@@ -2,6 +2,8 @@
   <img src="docs/images/banner.png" alt="Soleanna (sonic06-recomp): Sonic the Hedgehog (2006), PS3, recompiled to native PC" width="100%">
 </p>
 
+<p align="center"><b>English</b> · <a href="README.he.md">עברית</a></p>
+
 <p align="center">
   <a href="https://github.com/solvaris-studio/sonic06-recomp/releases/tag/v0.4.0"><img alt="Version 0.4.0" src="https://img.shields.io/badge/version-0.4.0-e8641e"></a>
   <img alt="Status: work in progress" src="https://img.shields.io/badge/status-work%20in%20progress-f59e0b">
@@ -236,3 +238,20 @@ Keep game files, and anything derived from them, out of git: the ISO, `game/`, `
 ## License
 
 The code in this repository is under the [MIT license](LICENSE). It does not cover the game, which belongs to SEGA, or the tools the launcher downloads, which have their own licenses. Sonic the Hedgehog is a trademark of SEGA, and this project is not affiliated with or endorsed by SEGA.
+
+<!-- solvaris-links:start -->
+
+---
+
+<p align="center">
+  <b>Made by Solvaris</b><br>
+  <a href="https://solvaris-website.pages.dev/">More apps, games and extensions</a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@solvaris-studio"><img src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&amp;logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/sol.varis/"><img src="https://img.shields.io/badge/Instagram-E4405F?logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@solvaris1"><img src="https://img.shields.io/badge/TikTok-000000?logo=tiktok&amp;logoColor=white" alt="TikTok"></a>
+</p>
+
+<!-- solvaris-links:end -->
